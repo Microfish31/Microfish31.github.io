@@ -7,7 +7,18 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>2024-{{ YEAR }}</copyright>
-    <lastBuildDate>Fri, 09 Aug 2024 06:17:17 +0000</lastBuildDate><atom:link href="https://microfish31.github.io/tags/cicd/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 06 Dec 2026 21:03:12 +0800</lastBuildDate><atom:link href="https://microfish31.github.io/tags/cicd/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Jenkins</title>
+      <link>https://microfish31.github.io/post/cicd-jenkins/</link>
+      <pubDate>Sun, 06 Dec 2026 21:03:12 +0800</pubDate>
+      
+      <guid>https://microfish31.github.io/post/cicd-jenkins/</guid>
+      
+        <description>&lt;p&gt;Jenkins is an open-source automation server widely used for CICD.&lt;/p&gt;</description>
+      
+    </item>
+    
     <item>
       <title>Argo</title>
       <link>https://microfish31.github.io/post/cicd-argo/</link>

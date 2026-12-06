@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html
+  dir="ltr"
+  lang="en"
+  data-theme=""
+  
+    class="html theme--light"
+  
+><head>
+  <title>
+    Microfish
+        |
+        Jenkins
+      
+
+    
+
+  </title>
+
+  
+  <meta charset="utf-8" /><meta name="generator" content="Hugo 0.123.7"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="author" content="Microfish" />
+  <meta
+    name="description"
+    content="Love travel , love writing."
+  />
+  
+  
+    
+    
+    <link
+      rel="stylesheet"
+      href="/scss/main.min.26d8396ded3f4aa47cc8d77a9fcb09fee1d20d223c6b3f074a21c7e217bc8c6d.css"
+      integrity="sha256-Jtg5be0/SqR8yNd6n8sJ/uHSDSI8az8HSiHH4he8jG0="
+      crossorigin="anonymous"
+      type="text/css"
+    />
+  
+
+  
+  <link
+    rel="stylesheet"
+    href="/css/markupHighlight.min.73ccfdf28df555e11009c13c20ced067af3cb021504cba43644c705930428b00.css"
+    integrity="sha256-c8z98o31VeEQCcE8IM7QZ688sCFQTLpDZExwWTBCiwA="
+    crossorigin="anonymous"
+    type="text/css"
+  />
+  
+  
+  <link
+    rel="stylesheet"
+    href="/fontawesome/css/fontawesome.min.7d272de35b410fb165377550cdf9c4d3a80fbbcc961e111914e4d5c0eaf5729f.css"
+    integrity="sha256-fSct41tBD7FlN3VQzfnE06gPu8yWHhEZFOTVwOr1cp8="
+    crossorigin="anonymous"
+    type="text/css"
+  />
+  
+  <link
+    rel="stylesheet"
+    href="/fontawesome/css/solid.min.55d8333481b07a08e07cf6f37319753a2b47e99f4c395394c5747b48b495aa9b.css"
+    integrity="sha256-VdgzNIGwegjgfPbzcxl1OitH6Z9MOVOUxXR7SLSVqps="
+    crossorigin="anonymous"
+    type="text/css"
+  />
+  
+  <link
+    rel="stylesheet"
+    href="/fontawesome/css/regular.min.a7448d02590b43449364b6b5922ed9af5410abb4de4238412a830316dedb850b.css"
+    integrity="sha256-p0SNAlkLQ0STZLa1ki7Zr1QQq7TeQjhBKoMDFt7bhQs="
+    crossorigin="anonymous"
+    type="text/css"
+  />
+  
+  <link
+    rel="stylesheet"
+    href="/fontawesome/css/brands.min.9ed75a5d670c953fe4df935937674b4646f92674367e9e66eb995bb04e821647.css"
+    integrity="sha256-ntdaXWcMlT/k35NZN2dLRkb5JnQ2fp5m65lbsE6CFkc="
+    crossorigin="anonymous"
+    type="text/css"
+  />
+  
+  <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+
+  <link rel="canonical" href="https://microfish31.github.io/post/cicd-jenkins/" />
+
+  
+  
+  
+  
+  <script
+    type="text/javascript"
+    src="/js/anatole-header.min.f9132794301a01ff16550ed66763482bd848f62243d278f5e550229a158bfd32.js"
+    integrity="sha256-&#43;RMnlDAaAf8WVQ7WZ2NIK9hI9iJD0nj15VAimhWL/TI="
+    crossorigin="anonymous"
+  ></script>
+
+  
+    
+    
+    <script
+      type="text/javascript"
+      src="/js/anatole-theme-switcher.min.d6d329d93844b162e8bed1e915619625ca91687952177552b9b3e211014a2957.js"
+      integrity="sha256-1tMp2ThEsWLovtHpFWGWJcqRaHlSF3VSubPiEQFKKVc="
+      crossorigin="anonymous"
+    ></script>
+  
+
+  
+
+
+  
+  <meta name="twitter:card" content="summary"/><meta name="twitter:title" content="Jenkins"/>
+<meta name="twitter:description" content="Jenkins is an open-source automation server widely used for CICD."/>
+
+
+
+  
+  <meta property="og:title" content="Jenkins" />
+<meta property="og:description" content="Jenkins is an open-source automation server widely used for CICD." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://microfish31.github.io/post/cicd-jenkins/" /><meta property="article:section" content="post" />
+<meta property="article:published_time" content="2026-12-06T21:03:12+08:00" />
+<meta property="article:modified_time" content="2026-12-06T21:03:12+08:00" /><meta property="og:site_name" content="Microfish" />
+
+
+
+
+  
+  
+  
+  
+  <script type="application/ld+json">
+    {
+        "@context": "http://schema.org",
+        "@type": "BlogPosting",
+        "articleSection": "post",
+        "name": "Jenkins",
+        "headline": "Jenkins",
+        "alternativeHeadline": "",
+        "description": "
+      
+        \u003cp\u003eJenkins is an open-source automation server widely used for CICD.\u003c\/p\u003e
+
+
+      
+
+
+    ",
+        "inLanguage": "en",
+        "isFamilyFriendly": "true",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https:\/\/microfish31.github.io\/post\/cicd-jenkins\/"
+        },
+        "author" : {
+            "@type": "Person",
+            "name": "Microfish"
+        },
+        "creator" : {
+            "@type": "Person",
+            "name": "Microfish"
+        },
+        "accountablePerson" : {
+            "@type": "Person",
+            "name": "Microfish"
+        },
+        "copyrightHolder" : {
+            "@type": "Person",
+            "name": "Microfish"
+        },
+        "copyrightYear" : "2026",
+        "dateCreated": "2026-12-06T21:03:12.00Z",
+        "datePublished": "2026-12-06T21:03:12.00Z",
+        "dateModified": "2026-12-06T21:03:12.00Z",
+        "publisher":{
+            "@type":"Organization",
+            "name": "Microfish",
+            "url": "https://microfish31.github.io/",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https:\/\/microfish31.github.io\/favicon-32x32.png",
+                "width":"32",
+                "height":"32"
+            }
+        },
+        "image": 
+      [
+      ]
+
+    ,
+        "url" : "https:\/\/microfish31.github.io\/post\/cicd-jenkins\/",
+        "wordCount" : "1712",
+        "genre" : [ ],
+        "keywords" : [ 
+      
+      "cicd"
+
+    ]
+    }
+  </script>
+
+
+</head>
+<body class="body">
+    <div class="wrapper">
+      <aside
+        
+          class="wrapper__sidebar"
+        
+      ><div
+  class="sidebar
+    animated fadeInDown
+  "
+>
+  <div class="sidebar__content">
+    <div class="sidebar__introduction">
+      <img
+        class="sidebar__introduction-profileimage"
+        src="https://avatars.githubusercontent.com/u/75024370?v=4"
+        alt="profile picture"
+      />
+      
+        <div class="sidebar__introduction-title">
+          <a href="/">Microfish</a>
+        </div>
+      
+      <div class="sidebar__introduction-description">
+        <p>Love travel , love writing.</p>
+      </div>
+    </div>
+    <ul class="sidebar__list">
+      
+    </ul>
+  </div><footer class="footer footer__sidebar">
+  <ul class="footer__list">
+    <li class="footer__item">
+      &copy;
+      
+        Microfish
+        2026
+      
+    </li>
+    
+  </ul>
+</footer>
+  
+  <script
+    type="text/javascript"
+    src="/js/medium-zoom.min.1248fa75275e5ef0cbef27e8c1e27dc507c445ae3a2c7d2ed0be0809555dac64.js"
+    integrity="sha256-Ekj6dSdeXvDL7yfoweJ9xQfERa46LH0u0L4ICVVdrGQ="
+    crossorigin="anonymous"
+  ></script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.13.0/dist/katex.min.css" integrity="sha384-t5CR&#43;zwDAROtph0PXGte6ia8heboACF9R5l/DiY&#43;WZ3P2lxNgvJkQk5n7GPvLMYw" crossorigin="anonymous" /><script defer src="https://cdn.jsdelivr.net/npm/katex@0.13.0/dist/katex.min.js" integrity="sha384-FaFLTlohFghEIZkw6VGwmf9ISTubWAVYW8tG8&#43;w2LAIftJEULZABrF9PPFv&#43;tVkH" crossorigin="anonymous"></script><script
+      defer
+      src="https://cdn.jsdelivr.net/npm/katex@0.13.0/dist/contrib/auto-render.min.js"
+      integrity="sha384-bHBqxz8fokvgoJ/sc17HODNxa42TlaEhB&#43;w8ZJXTc2nZf1VgEaFZeZvT4Mznfz0v"
+      crossorigin="anonymous"
+      onload="renderMathInElement(document.body);"
+    ></script></div>
+</aside>
+      <main
+        
+          class="wrapper__main"
+        
+      >
+        <header class="header"><div
+  class="
+    animated fadeInDown
+  "
+>
+  <a role="button" class="navbar-burger" data-target="navMenu" aria-label="menu" aria-expanded="false">
+    <span aria-hidden="true" class="navbar-burger__line"></span>
+    <span aria-hidden="true" class="navbar-burger__line"></span>
+    <span aria-hidden="true" class="navbar-burger__line"></span>
+  </a>
+  <nav class="nav">
+    <ul class="nav__list" id="navMenu">
+      
+      
+        
+        
+          <li class="nav__list-item">
+            
+            <a
+              
+              href="/"
+              
+              title=""
+              >Home</a
+            >
+          </li>
+        
+
+      
+        
+        
+          <li class="nav__list-item">
+            
+            <a
+              
+              href="/post/"
+              
+              title=""
+              >Posts</a
+            >
+          </li>
+        
+
+      
+        
+        
+          <li class="nav__list-item">
+            
+            <a
+              
+              href="/about/"
+              
+              title=""
+              >About</a
+            >
+          </li>
+        
+
+      
+        
+        
+          <li class="nav__list-item">
+            
+            <a
+              
+              href="/portfolio/"
+              
+              title=""
+              >Portfolio</a
+            >
+          </li>
+        
+
+      
+        
+        
+          <li class="nav__list-item">
+            
+            <a
+              
+              href="/contact/"
+              
+              title=""
+              >Contact</a
+            >
+          </li>
+        
+
+      
+    </ul>
+    <ul class="nav__list nav__list--end">
+      
+      
+        <li class="nav__list-item">
+          <div class="themeswitch">
+            <a title="Switch Theme">
+              <i class="fas fa-adjust fa-fw" aria-hidden="true"></i>
+            </a>
+          </div>
+        </li>
+      
+    </ul>
+  </nav>
+</div>
+</header>
+  <div
+    class="post 
+      animated fadeInDown
+    "
+  >
+    
+    <div class="post__content">
+      <h1>Jenkins</h1>
+      
+        <ul class="post__meta">
+          <li class="post__meta-item">
+            <em class="fas fa-calendar-day post__meta-icon"></em>
+            <span class="post__meta-text"
+              >
+                
+                  Sun, Dec 6, 2026
+                
+
+              
+            </span>
+          </li>
+          <li class="post__meta-item">
+            <em class="fas fa-stopwatch post__meta-icon"></em>
+            <span class="post__meta-text">9-minute read</span>
+          </li>
+        </ul>
+      <p>Jenkins is an open-source automation server widely used for CICD.</p>
+<h2 id="jenkins-cicd">Jenkins CI/CD</h2>
+<h3 id="1-introduction">1. Introduction</h3>
+<p><a href="https://www.jenkins.io/">Jenkins</a> automates the software development lifecycle by integrating source code management, code quality checks, testing, image building, security scanning, and deployment.</p>
+<h4 id="core-concepts">Core Concepts</h4>
+<ul>
+<li><strong>Controller</strong>: Manages Jenkins configuration, jobs, pipelines, and agents.</li>
+<li><strong>Agent</strong>: Executes pipeline tasks assigned by the controller.</li>
+<li><strong>Executor</strong>: Defines how many tasks a node can execute concurrently.</li>
+<li><strong>Pipeline</strong>: Defines an automated CI/CD workflow.</li>
+<li><strong>Stage</strong>: Represents a logical phase in a pipeline.</li>
+<li><strong>Step</strong>: Executes an individual task within a stage.</li>
+<li><strong>Plugin</strong>: Extends Jenkins functionality.</li>
+</ul>
+<h4 id="cicd-workflow-example">CI/CD Workflow example</h4>
+<pre tabindex="0"><code>GitHub / GitLab
+      |
+      v
+   Ruff Lint
+      |
+      v
+ Docker Build
+      |
+      v
+  Trivy Scan
+      |
+      v
+    Deploy
+      |
+      v
+ Application
+</code></pre><h3 id="2-deployment-architecture">2. Deployment Architecture</h3>
+<p>There are two possible deployment architectures.</p>
+<h4 id="a-jenkins-with-docker-cli">A. Jenkins with Docker CLI</h4>
+<p>A simple architecture where Jenkins runs directly inside a Docker container and uses the host Docker Engine through the Docker socket.</p>
+<pre tabindex="0"><code>+----------------------------------+
+|         Jenkins Container        |
+|                                  |
+|  Jenkins Controller              |
+|  Pipeline Executor               |
+|  Docker CLI                      |
+|  Docker Compose Plugin           |
++----------------+-----------------+
+                 |
+                 | Docker Socket
+                 v
++----------------------------------+
+|          Host Docker Engine      |
+|                                  |
+|  +-------------+                 |
+|  | Ruff        |                 |
+|  +-------------+                 |
+|                                  |
+|  +-------------+                 |
+|  | Trivy       |                 |
+|  +-------------+                 |
+|                                  |
+|  +-------------+                 |
+|  | Application |                 |
+|  +-------------+                 |
++----------------------------------+
+</code></pre><p><strong>Workflow:</strong></p>
+<ol>
+<li>Jenkins runs inside a Docker container.</li>
+<li>Docker CLI is installed in the Jenkins image.</li>
+<li>The host Docker socket is mounted into Jenkins.</li>
+<li>Jenkins executes Docker commands through the host Docker Engine.</li>
+<li>Docker containers are created to execute tools such as Ruff and Trivy.</li>
+</ol>
+<p><strong>Advantages:</strong></p>
+<ul>
+<li>Simple deployment and maintenance.</li>
+<li>No additional Jenkins Agent required.</li>
+<li>Suitable for single-server environments.</li>
+<li>Supports Docker Build, Run, and Compose operations.</li>
+</ul>
+<p><strong>Disadvantages:</strong></p>
+<ul>
+<li>Jenkins Controller also handles pipeline execution.</li>
+<li>Docker socket access provides extensive control over the host.</li>
+</ul>
+<h4 id="b-jenkins-controller--jenkins-agent">B. Jenkins Controller &amp; Jenkins Agent</h4>
+<p>A distributed architecture that separates pipeline management from task execution.</p>
+<pre tabindex="0"><code>+----------------------------+
+|     Jenkins Controller     |
+|                            |
+| Pipeline Management        |
+| Job Scheduling             |
++-------------+--------------+
+              |
+              | Agent Communication
+              v
++----------------------------+
+|       Jenkins Agent        |
+|                            |
+| Docker CLI                 |
+| Docker Compose             |
+| Pipeline Execution         |
++-------------+--------------+
+              |
+              | Docker Socket
+              v
++----------------------------+
+|       Docker Engine        |
+|                            |
+| Build / Test / Deploy      |
++----------------------------+
+</code></pre><p><strong>Workflow:</strong></p>
+<ol>
+<li>Controller manages pipelines and schedules tasks.</li>
+<li>Agent receives assigned tasks from Controller.</li>
+<li>Agent executes pipeline stages.</li>
+<li>Docker CLI communicates with the Agent host&rsquo;s Docker Engine.</li>
+<li>Multiple Agents can be configured to handle different workloads or servers.</li>
+</ol>
+<p><strong>Advantages:</strong></p>
+<ul>
+<li>Separates pipeline management from execution.</li>
+<li>Supports multiple execution nodes.</li>
+<li>Easier to scale across multiple Linux servers.</li>
+<li>Reduces workload on the Controller.</li>
+</ul>
+<p><strong>Disadvantages:</strong></p>
+<ul>
+<li>Requires additional Agent configuration.</li>
+<li>More complex infrastructure and maintenance.</li>
+<li>Requires Agent connectivity and credential management.</li>
+</ul>
+<h4 id="architecture-selection">Architecture Selection</h4>
+<p>Start with <strong>Architecture A</strong> for a single-server environment.</p>
+<p>Architecture B becomes more useful when the CI/CD workload grows or when multiple servers need dedicated build and deployment environments.</p>
+<p>Note that Architecture A can also deploy applications to remote Linux servers through SSH, Docker Context, or other remote deployment mechanisms. Jenkins and its deployment targets do not have to run on the same machine.</p>
+<h2 id="3-architecture-a---environment-setup">3. Architecture A - Environment Setup</h2>
+<h3 id="step-1-build-a-custom-jenkins-image">Step 1. Build a Custom Jenkins Image</h3>
+<p>Create a <code>Dockerfile</code>:</p>
+<pre tabindex="0"><code>FROM jenkins/jenkins:lts-jdk21
+
+USER root
+
+# Install Docker CLI
+COPY --from=library/docker:29-cli \
+    /usr/local/bin/docker \
+    /usr/local/bin/docker
+
+# Install Docker CLI Plugins (Docker Compose)
+COPY --from=library/docker:29-cli \
+    /usr/local/libexec/docker/cli-plugins \
+    /usr/local/libexec/docker/cli-plugins
+
+# Force Git to use HTTP/1.1
+RUN git config --system http.version HTTP/1.1
+
+USER jenkins
+</code></pre><p><strong>Why install Docker CLI?</strong></p>
+<p>Jenkins runs inside a container, so Docker commands are not automatically available.</p>
+<p>The custom image includes:</p>
+<ul>
+<li><strong>Docker CLI</strong>: Executes Docker commands such as <code>docker build</code> and <code>docker run</code>.</li>
+<li><strong>Docker Compose Plugin</strong>: Provides the <code>docker compose</code> command.</li>
+<li><strong>Docker Socket</strong>: Allows Docker CLI to communicate with the host Docker Engine.</li>
+</ul>
+<p>Docker CLI does not include a Docker Engine. The actual container operations are handled by the host Docker Engine.</p>
+<h3 id="step-2-configure-docker-compose">Step 2. Configure Docker Compose</h3>
+<p>Create a <code>compose.yaml</code>:</p>
+<pre tabindex="0"><code>services:
+  jenkins:
+    build: .
+    image: custom/jenkins-docker:lts-jdk21
+    container_name: jenkins
+    restart: always
+
+    ports:
+      - &#34;8080:8080&#34;
+
+    group_add:
+      - &#34;999&#34; # Replace with the host Docker Socket GID
+
+    volumes:
+      - jenkins_home:/var/jenkins_home
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./force-english.groovy:/usr/share/jenkins/ref/init.groovy.d/force-english.groovy:ro
+
+volumes:
+  jenkins_home:
+</code></pre><p>Check the Docker socket group ID on the host:</p>
+<pre tabindex="0"><code>stat -c &#39;%g&#39; /var/run/docker.sock
+</code></pre><p>Replace <code>999</code> with the returned GID.</p>
+<p>The Docker socket allows Jenkins to control the host Docker Engine. Therefore, access to this socket should be treated as a highly privileged permission.</p>
+<h4 id="start-jenkins">Start Jenkins</h4>
+<pre tabindex="0"><code>docker compose up -d --build
+</code></pre><p>The command:</p>
+<ul>
+<li><code>up</code>: Creates and starts services.</li>
+<li><code>-d</code>: Runs containers in detached mode.</li>
+<li><code>--build</code>: Builds images before starting services.</li>
+</ul>
+<p>Useful commands:</p>
+<pre tabindex="0"><code># Build and start
+docker compose up -d --build
+
+# Start without rebuilding
+docker compose up -d
+
+# Stop and remove containers
+docker compose down
+
+# Check service status
+docker compose ps
+
+# View logs
+docker compose logs -f jenkins
+
+# Restart Jenkins
+docker compose restart jenkins
+</code></pre><h3 id="step-3-configure-jenkins-language">Step 3. Configure Jenkins Language</h3>
+<p>Create <code>force-english.groovy</code>:</p>
+<pre tabindex="0"><code>import org.jvnet.localizer.LocaleProvider
+
+LocaleProvider.setProvider(new LocaleProvider() {
+    @Override
+    Locale get() {
+        return Locale.ENGLISH
+    }
+})
+</code></pre><p>Mount the script into:</p>
+<pre tabindex="0"><code>/usr/share/jenkins/ref/init.groovy.d/
+</code></pre><p>Jenkins executes initialization Groovy scripts during startup.</p>
+<p>This configuration sets the default Jenkins language to English.</p>
+<h3 id="step-4-configure-git">Step 4. Configure Git</h3>
+<p>Create <code>config.sh</code>:</p>
+<pre tabindex="0"><code>#!/bin/bash
+
+docker exec jenkins git config --global http.postBuffer 524288000
+
+docker exec jenkins git config --global http.version HTTP/1.1
+
+docker exec jenkins git config --global core.compression 0
+</code></pre><p>Execute:</p>
+<pre tabindex="0"><code>chmod +x config.sh
+./config.sh
+</code></pre><p>These configurations are intended to help address Git HTTP transfer issues:</p>
+<ul>
+<li><code>http.postBuffer</code>: Adjusts the HTTP post buffer size.</li>
+<li><code>http.version</code>: Forces Git to use HTTP/1.1.</li>
+<li><code>core.compression</code>: Disables Git compression.</li>
+</ul>
+<p>These are troubleshooting configurations rather than mandatory settings for every Jenkins installation.</p>
+<h2 id="4-jenkins-plugin-installation">4. Jenkins Plugin Installation</h2>
+<p>For environments without direct internet access, Jenkins plugins can be downloaded on another machine and transferred to the Jenkins server.</p>
+<h3 id="step-1-download-plugins">Step 1. Download Plugins</h3>
+<p>Create <code>install_plugins.sh</code>:</p>
+<pre tabindex="0"><code>#!/bin/bash
+
+mkdir -p ./minimal-plugins
+
+docker run --rm \
+  -v &#34;$(pwd)/minimal-plugins:/usr/share/jenkins/ref/plugins&#34; \
+  jenkins/jenkins:lts-jdk21 \
+  jenkins-plugin-cli --plugins \
+    workflow-aggregator \
+    git \
+    credentials-binding \
+    docker-workflow
+
+tar -czvf jenkins-minimal-plugins.tar.gz minimal-plugins/
+</code></pre><p>The selected plugins:</p>
+<ul>
+<li><code>workflow-aggregator</code>: Jenkins Pipeline functionality.</li>
+<li><code>git</code>: Git repository integration.</li>
+<li><code>credentials-binding</code>: Securely exposes credentials to pipeline steps.</li>
+<li><code>docker-workflow</code>: Docker integration for Jenkins pipelines.</li>
+</ul>
+<p>The Jenkins Plugin CLI also resolves required plugin dependencies.</p>
+<h3 id="step-2-transfer-plugins">Step 2. Transfer Plugins</h3>
+<p>Create <code>send_plugins.sh</code>:</p>
+<pre tabindex="0"><code>#!/bin/bash
+
+tar -xzvf jenkins-minimal-plugins.tar.gz
+
+docker cp ./minimal-plugins/. \
+    jenkins:/var/jenkins_home/plugins/
+
+docker exec -u root jenkins \
+    chown -R jenkins:jenkins /var/jenkins_home/plugins
+
+docker restart jenkins
+</code></pre><p>Execute:</p>
+<pre tabindex="0"><code>chmod +x send_plugins.sh
+./send_plugins.sh
+</code></pre><p>This transfers the downloaded plugins into Jenkins and restarts the container.</p>
+<h2 id="5-cicd-pipeline">5. CI/CD Pipeline</h2>
+<p>The pipeline consists of five main stages.</p>
+<h3 id="pipeline-workflow">Pipeline Workflow</h3>
+<h4 id="1-checkout-code">1. Checkout Code</h4>
+<p>Retrieve source code from GitHub.</p>
+<h4 id="2-ruff-lint">2. Ruff Lint</h4>
+<p>Run Ruff inside a dedicated Docker container to check Python code quality.</p>
+<h4 id="3-build-docker-image">3. Build Docker Image</h4>
+<p>Build the application Docker image.</p>
+<h4 id="4-trivy-image-scan">4. Trivy Image Scan</h4>
+<p>Scan the Docker image for HIGH and CRITICAL vulnerabilities.</p>
+<h4 id="5-deploy-service">5. Deploy Service</h4>
+<p>Deploy the application using Docker Compose.</p>
+<h3 id="jenkinsfile">Jenkinsfile</h3>
+<pre tabindex="0"><code>pipeline {
+    agent any
+
+    environment {
+        IMAGE_NAME = &#34;&lt;IMAGE NAME&gt;&#34;
+        IMAGE_TAG = &#34;v0.1.0&#34;
+        CONTAINER_NAME = &#34;&lt;CONTAINER NAME&gt;&#34;
+
+        // CI Tools
+        RUFF_IMAGE = &#34;ghcr.io/astral-sh/ruff:0.17.6-alpine&#34;
+        TRIVY_IMAGE = &#34;aquasec/trivy:0.77.0&#34;
+    }
+
+    stages {
+
+        stage(&#39;1. Checkout Code&#39;) {
+            steps {
+                git branch: &#39;develop&#39;,
+                    credentialsId: &#39;&lt;ID&gt;&#39;,
+                    url: &#39;&lt;REPO&gt;&#39;
+            }
+        }
+
+        stage(&#39;2. Ruff Lint&#39;) {
+            agent {
+                docker {
+                    image &#34;${RUFF_IMAGE}&#34;
+                    args &#39;--entrypoint=&#34;&#34;&#39;
+                    reuseNode true
+                }
+            }
+
+            steps {
+                sh &#39;ruff check --no-cache . || true&#39;
+            }
+        }
+
+        stage(&#39;3. Build Docker Image&#39;) {
+            steps {
+                sh &#39;&#39;&#39;
+                    echo &#34;Building Docker Image...&#34;
+
+                    docker build \
+                        -t ${IMAGE_NAME}:${IMAGE_TAG} .
+                &#39;&#39;&#39;
+            }
+        }
+
+        stage(&#39;4. Trivy Image Scan&#39;) {
+            agent {
+                docker {
+                    image &#34;${TRIVY_IMAGE}&#34;
+                    args &#39;&#39;&#39;
+                        --entrypoint=&#39;&#39;
+                        -u 0:0
+                        -e HOME=/root
+                        -v /var/run/docker.sock:/var/run/docker.sock
+                        -v trivy-cache:/root/.cache
+                    &#39;&#39;&#39;
+                    reuseNode true
+                }
+            }
+
+            steps {
+                sh &#34;&#34;&#34;
+                    trivy image \
+                        --scanners vuln \
+                        --severity HIGH,CRITICAL \
+                        --ignore-unfixed \
+                        --exit-code 0 \
+                        ${IMAGE_NAME}:${IMAGE_TAG}
+                &#34;&#34;&#34;
+            }
+        }
+
+        stage(&#39;5. Deploy Service&#39;) {
+            steps {
+                sh &#39;&#39;&#39;
+                    echo &#34;Deploying Service...&#34;
+
+                    docker compose up -d --build
+                &#39;&#39;&#39;
+            }
+        }
+    }
+
+    post {
+        success {
+            echo &#39;Deployment completed successfully!&#39;
+        }
+
+        failure {
+            echo &#39;Pipeline failed!&#39;
+        }
+
+        always {
+            echo &#39;CI/CD Pipeline finished.&#39;
+        }
+    }
+}
+</code></pre><h4 id="docker-agent-configuration">Docker Agent Configuration</h4>
+<p>The Ruff and Trivy stages use Docker Agents.
+For example:</p>
+<pre tabindex="0"><code>agent {
+    docker {
+        image &#34;${RUFF_IMAGE}&#34;
+        args &#39;--entrypoint=&#34;&#34;&#39;
+        reuseNode true
+    }
+}
+</code></pre><ul>
+<li><code>image</code>: Specifies the Docker image used to execute the stage.</li>
+<li><code>args</code>: Passes additional Docker run arguments.</li>
+<li><code>reuseNode true</code>: Reuses the current node and workspace instead of allocating a separate workspace.</li>
+</ul>
+<p>This allows CI tools to run in isolated containers without installing them directly inside the Jenkins image.</p>
+<h4 id="important-pipeline-notes">Important Pipeline Notes</h4>
+<p><strong>Ruff</strong></p>
+<pre tabindex="0"><code>ruff check --no-cache . || true
+</code></pre><p><code>|| true</code> prevents Ruff failures from failing the pipeline.
+This is useful during initial development, but should be removed if lint errors need to block deployment.</p>
+<p><strong>Trivy</strong></p>
+<pre tabindex="0"><code>--severity HIGH,CRITICAL
+--ignore-unfixed
+--exit-code 0
+</code></pre><p>This configuration reports HIGH and CRITICAL vulnerabilities while allowing the pipeline to continue.
+For strict security enforcement, change <code>--exit-code 0</code> to <code>--exit-code 1</code>.</p>
+<h2 id="6-project-structure">6. Project Structure</h2>
+<h4 id="jenkins-infrastructure">Jenkins Infrastructure</h4>
+<pre tabindex="0"><code>jenkins/
+│
+├── Dockerfile
+├── compose.yaml
+├── force-english.groovy
+│
+├── config.sh
+│
+├── install_plugins.sh
+├── send_plugins.sh
+│
+└── jenkins-minimal-plugins.tar.gz
+</code></pre><h2 id="7-important-concepts">7. Important Concepts</h2>
+<h4 id="docker-cli-vs-docker-engine">Docker CLI vs Docker Engine</h4>
+<p>Docker CLI provides commands to interact with Docker Engine.</p>
+<p>In this architecture, Jenkins uses Docker CLI to communicate with the host Docker Engine through the mounted Docker socket.</p>
+<h4 id="docker-socket">Docker Socket</h4>
+<pre tabindex="0"><code>/var/run/docker.sock
+</code></pre><p>The Docker socket provides communication between Docker CLI and Docker Engine.</p>
+<p>Mounting this socket allows Jenkins to manage containers on the host.</p>
+<p><strong>Security note:</strong> Docker socket access effectively grants extensive control over the host. Only trusted pipelines and administrators should have access.</p>
+<h4 id="docker-agent">Docker Agent</h4>
+<p>A Docker Agent allows Jenkins to execute a pipeline stage inside a dedicated container.</p>
+<p>This is useful for tools such as Ruff and Trivy because they do not need to be installed directly in the Jenkins image.</p>
+<h4 id="docker-compose">Docker Compose</h4>
+<p>Docker Compose manages multi-container applications through a declarative YAML configuration.</p>
+<p>Instead of manually executing multiple <code>docker run</code> commands, services can be managed through a single Compose file.</p>
+<h2 id="8-future-improvements">8. Future Improvements</h2>
+<p>Potential improvements for the CI/CD infrastructure:</p>
+<ul>
+<li><strong>Multiple Jenkins Agents</strong>: Distribute build and deployment workloads across multiple servers.</li>
+<li><strong>Remote Deployment</strong>: Deploy applications to remote Linux servers through SSH or Docker Context.</li>
+<li><strong>Portainer</strong>: Centralize container monitoring and management.</li>
+<li><strong>Security Enforcement</strong>: Fail pipelines when HIGH or CRITICAL vulnerabilities are detected.</li>
+<li><strong>Automated Testing</strong>: Add unit tests and integration tests before deployment.</li>
+<li><strong>Image Registry</strong>: Push built images to a private or public registry instead of relying on locally available images.</li>
+<li><strong>Deployment Strategies</strong>: Introduce rolling updates or blue-green deployment for production services.</li>
+</ul></div>
+    <div class="post__footer">
+      
+
+      
+        <span><a class="tag" href="/tags/cicd/">cicd</a></span>
+
+
+      
+    </div>
+
+    <div id="comment">
+          <h2>comments</h2>
+          <div id="commento"></div>
+<script defer src="https://cdn.commento.io/js/commento.js"></script>
+<noscript>Please enable JavaScript to load the comments.</noscript>
+
+        </div>
+  </div>
+
+      </main>
+    </div><footer class="footer footer__base">
+  <ul class="footer__list">
+    <li class="footer__item">
+      &copy;
+      
+        Microfish
+        2026
+      
+    </li>
+    
+  </ul>
+</footer>
+  
+  <script
+    type="text/javascript"
+    src="/js/medium-zoom.min.1248fa75275e5ef0cbef27e8c1e27dc507c445ae3a2c7d2ed0be0809555dac64.js"
+    integrity="sha256-Ekj6dSdeXvDL7yfoweJ9xQfERa46LH0u0L4ICVVdrGQ="
+    crossorigin="anonymous"
+  ></script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.13.0/dist/katex.min.css" integrity="sha384-t5CR&#43;zwDAROtph0PXGte6ia8heboACF9R5l/DiY&#43;WZ3P2lxNgvJkQk5n7GPvLMYw" crossorigin="anonymous" /><script defer src="https://cdn.jsdelivr.net/npm/katex@0.13.0/dist/katex.min.js" integrity="sha384-FaFLTlohFghEIZkw6VGwmf9ISTubWAVYW8tG8&#43;w2LAIftJEULZABrF9PPFv&#43;tVkH" crossorigin="anonymous"></script><script
+      defer
+      src="https://cdn.jsdelivr.net/npm/katex@0.13.0/dist/contrib/auto-render.min.js"
+      integrity="sha384-bHBqxz8fokvgoJ/sc17HODNxa42TlaEhB&#43;w8ZJXTc2nZf1VgEaFZeZvT4Mznfz0v"
+      crossorigin="anonymous"
+      onload="renderMathInElement(document.body);"
+    ></script></body>
+</html>
+
+<script src="https://unpkg.com/mermaid@8.13.4/dist/mermaid.min.js"></script>
+<script>
+  mermaid.initialize({ startOnLoad: true });
+</script>
